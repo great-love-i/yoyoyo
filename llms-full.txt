@@ -1,0 +1,144 @@
+# Sumit Sharma
+
+> Cybersecurity and networking student at Lincoln International College in Kathmandu, Nepal, focused on network defense, Linux, and identity and access management (IAM).
+
+Canonical site: https://sumitsharma1.com.np/
+Last updated: 2026-12-23
+
+## About me
+
+I'm Sumit, a cyber security student at Lincoln International College in Kathmandu. I am interested in how systems and networks work underneath, and in how they fail. I want to learn to make them harder to break.
+
+I learn by building things. I program in Python and C++, run Linux and networking labs at home, capture packets, map routing tables, and write small scanners. My code and experiments are on GitHub.
+
+My goal in life is to become an IAM (Identity and Access Management) professional. In that job I would control who can access what, check sign-ins, and keep systems secure.
+
+## Tech stack
+
+The languages and tools I use for coursework and personal projects.
+
+### Programming Languages
+
+- Python
+- C++
+- C
+
+### Operating Systems
+
+- Windows 11
+- macOS
+- Windows Server 2019 Administration
+- Kali Linux
+- Parrot Security OS
+
+### Virtualization and labs
+
+- UTM
+- VMware
+- Oracle VirtualBox
+- Metasploitable
+
+### Security and networking tools
+
+- Wireshark
+- Nmap
+- Cisco Packet Tracer
+
+### Identity and access
+
+- RBAC
+- ABAC
+- SSO
+- MFA
+- OAuth 2.0
+- OpenID Connect
+- Active Directory
+- LDAP
+- Access Control
+- Least Privilege
+
+### IAM platforms
+
+- Microsoft Entra ID
+- Microsoft Azure
+- Okta
+- CyberArk
+- Auth0
+- JumpCloud
+
+### Version Control
+
+- Git
+- GitHub
+
+### Code Editors
+
+- Dev-C++
+- Sublime Text
+- VS Code
+
+## Education
+
+I'm currently an undergraduate studying cyber security and networking. Coursework covers networks and systems, Linux and Windows Server administration, programming, databases, and security. It also includes maths, statistics, and professional skills.
+
+- Level: Undergraduate
+- Institution: Lincoln International College (https://licnepal.edu.np)
+- Program: Bachelor of Computer Science Cyber Security & Network Technology (Hons)
+- Started: November 2025
+- Career goal: IAM (Identity and Access Management) professional
+
+## Experience
+
+Coursework and self-learning outside class, mostly home labs and programming practice as I learn the basics.
+
+### Home networking lab (Independent practice)
+
+Host discovery, routing tables, and packet capture on Kali Linux while I study TCP/IP, DNS, and HTTP.
+
+### Programming coursework (Coursework)
+
+Python, C++, and NASM assembly, from packet parsers and scanners to bare-metal hello-world programs.
+
+### Security fundamentals (Coursework)
+
+Learning information assurance, network security, and ethical hacking fundamentals alongside my degree modules.
+
+### Identity and access management (Independent practice)
+
+Who can access what, how sign-in is verified, and which tools enforce it.
+
+### Linux environment (Daily environment)
+
+Kali Linux is my daily environment for coursework and labs. I use Git and GitHub for project work.
+
+## FAQ
+
+### Who is Sumit Sharma?
+
+Sumit Sharma is a cybersecurity and networking student at Lincoln International College in Kathmandu, Nepal. He is studying for a Bachelor of Computer Science Cyber Security and Network Technology (Hons) degree and is building practical skills in network defense, Linux, and identity and access management.
+
+### What does Sumit Sharma study?
+
+Sumit is an undergraduate at Lincoln International College in Kathmandu, enrolled in the Bachelor of Computer Science Cyber Security and Network Technology (Hons) program since November 2025. His coursework covers networks and systems, Linux and Windows Server administration, programming, databases, security, maths, and statistics.
+
+### What are Sumit Sharma's technical skills?
+
+Sumit programs in Python, C++, and C, and uses Kali Linux, Parrot Security OS, Wireshark, Nmap, and Cisco Packet Tracer for networking and security labs. His identity and access management skills include RBAC, ABAC, SSO, MFA, OAuth 2.0, OpenID Connect, Active Directory, LDAP, Microsoft Entra ID, Microsoft Azure, Okta, CyberArk, Auth0, and JumpCloud.
+
+### What is Sumit Sharma's career goal?
+
+Sumit aims to become an Identity and Access Management (IAM) professional. In that role he wants to control who can access what, review sign-ins, and keep systems secure.
+
+### How can I contact Sumit Sharma?
+
+Email sumitsharma9753108@gmail.com, use the contact page at https://sumitsharma1.com.np/contact/, or connect on GitHub, LinkedIn or Instagram.
+
+## Contact
+
+- Contact page: https://sumitsharma1.com.np/contact/
+- Email: sumitsharma9753108@gmail.com
+- GitHub: https://github.com/great-love-i
+- LinkedIn: https://www.linkedin.com/in/sumit-sharma-a25620385
+- Instagram: https://www.instagram.com/sumit_sharma_o0
+
+Copyright 2026 Sumit Sharma.

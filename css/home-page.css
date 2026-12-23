@@ -778,6 +778,52 @@ html[data-motion-paused="true"] .intro-scrollIndicator::before {
   max-width: var(--maxWidthProse);
 }
 
+/* ===== css/routes/faq.css ===== */
+.faq-faq {
+  display: flex;
+  padding-block: var(--space4XL);
+
+  @media (max-width: 696px) {
+    padding-block: var(--space2XL);
+  }
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.faq-item {
+  border-top: 1px solid color-mix(in lab, var(--text) 14%, transparent);
+  padding-block: var(--spaceL);
+  opacity: 0;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition:
+      opacity var(--durationL) ease,
+      transform var(--durationL) ease;
+    transform: translate3d(0, var(--spaceL), 0);
+  }
+
+  &[data-visible="true"] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.faq-question {
+  margin-bottom: var(--spaceS);
+  color: var(--textTitle);
+  font-size: var(--fontSizeBodyL);
+  font-weight: var(--fontWeightBold);
+  line-height: var(--lineHeightTitle);
+  text-wrap: balance;
+}
+
+.faq-answer {
+  max-width: var(--maxWidthProse);
+}
+
 /* ===== css/routes/contact-section.css ===== */
 .csec-contact {
   display: flex;

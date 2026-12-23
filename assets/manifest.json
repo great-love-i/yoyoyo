@@ -1,6 +1,9 @@
 {
   "short_name": "Sumit Sharma",
   "name": "Portfolio of Sumit Sharma",
+  "description": "Portfolio of Sumit Sharma, a cybersecurity and networking student in Kathmandu focused on network defense, secure systems, and identity and access management.",
+  "lang": "en",
+  "dir": "ltr",
   "icons": [
     {
       "src": "shortcut.png",

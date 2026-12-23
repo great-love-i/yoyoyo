@@ -3,26 +3,29 @@ and graphic assets behind this site. See humanstxt.org.
 
 _______________________________________________________________________________
 
-DESIGN & DEVELOPMENT
+TEAM
 
 Sumit Sharma
-Cybersecurity & Networking student, Kathmandu
+Cybersecurity & Networking student, Kathmandu, Nepal
 
-github.com/great-love-i
+GitHub: https://github.com/great-love-i
+Website: https://sumitsharma1.com.np/
 
 _______________________________________________________________________________
 
-TECHNOLOGY
+SITE
 
-React
-Remix
-Three.js
-Motion
+Language: English
+Last update: 2026-12-23
+Standards: HTML5, CSS3, JSON-LD
+Components: Three.js
+Software: Bun, esbuild
 
 _______________________________________________________________________________
 
 FONTS
 
 Inter
+Space Grotesk
 System font stack
 ui-monospace stack

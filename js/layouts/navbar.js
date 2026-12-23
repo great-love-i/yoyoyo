@@ -279,6 +279,7 @@ export function createNavbar() {
       stack: "#stack",
       education: "#education",
       experience: "#experience",
+      faq: "#faq",
       "home-contact": "#home-contact",
     };
     const sections = Object.keys(hashById)

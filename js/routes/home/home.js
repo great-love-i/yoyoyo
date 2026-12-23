@@ -5,6 +5,7 @@ import { createProfileSection } from "./profile.js";
 import { createTechStackSection } from "./tech-stack.js";
 import { createEducationSection } from "./education.js";
 import { createExperienceSection } from "./experience.js";
+import { createFaqSection } from "./faq.js";
 import { createContactSectionSection } from "./contact-section.js";
 
 const styles = { home: "home-home", pageBackground: "home-pageBackground" };
@@ -28,6 +29,10 @@ export function createHome() {
     (() => {
       const s = createExperienceSection({ id: "experience" });
       return { id: "experience", el: s.el, handle: s };
+    })(),
+    (() => {
+      const s = createFaqSection({ id: "faq" });
+      return { id: "faq", el: s.el, handle: s };
     })(),
     (() => {
       const s = createContactSectionSection({ id: "home-contact" });

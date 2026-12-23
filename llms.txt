@@ -1,0 +1,39 @@
+# Sumit Sharma
+
+> Sumit Sharma is a cybersecurity and networking student at Lincoln International College in Kathmandu, Nepal, focused on network defense, Linux, and identity and access management (IAM).
+
+## Key Pages
+
+- [Home](https://sumitsharma1.com.np/): Professional profile, tech stack, education, experience, FAQ, and contact details.
+- [Contact](https://sumitsharma1.com.np/contact/): Send a message or email Sumit Sharma directly.
+- [Full site content](https://sumitsharma1.com.np/llms-full.txt): Complete text of the portfolio in Markdown.
+
+## Profile
+
+- Name: Sumit Sharma
+- Location: Kathmandu, Nepal
+- Role: Cybersecurity and networking student
+- Institution: Lincoln International College
+- Program: Bachelor of Computer Science Cyber Security and Network Technology (Hons)
+- Started: November 2025
+- Career goal: Identity and Access Management (IAM) professional
+
+## Topics
+
+- Cybersecurity and network security
+- Linux and home networking labs: Kali Linux, Parrot Security OS, Wireshark, Nmap, and Cisco Packet Tracer
+- Programming: Python, C++, C, and NASM assembly
+- Identity and access management: RBAC, ABAC, SSO, MFA, OAuth 2.0, OpenID Connect, Active Directory, LDAP, Microsoft Entra ID, Microsoft Azure, Okta, CyberArk, Auth0, and JumpCloud
+- Networking fundamentals: TCP/IP, DNS, and HTTP
+
+## Contact and Links
+
+- Email: sumitsharma9753108@gmail.com
+- GitHub: https://github.com/great-love-i
+- LinkedIn: https://www.linkedin.com/in/sumit-sharma-a25620385
+- Instagram: https://www.instagram.com/sumit_sharma_o0
+
+## Optional
+
+- [Sitemap](https://sumitsharma1.com.np/sitemap.xml)
+- [Robots policy](https://sumitsharma1.com.np/robots.txt)

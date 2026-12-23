@@ -18,6 +18,10 @@ export const navLinks = [
     pathname: sitePath("#experience"),
   },
   {
+    label: "FAQ",
+    pathname: sitePath("#faq"),
+  },
+  {
     label: "Contact",
     pathname: sitePath("#home-contact"),
   },

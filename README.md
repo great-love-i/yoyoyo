@@ -38,7 +38,8 @@ off the main thread; everything else is local too.
   displacement sphere (custom Phong shaders) and procedural MacBook scenes
   on an OffscreenCanvas worker, plus scene disposal helpers
 - `assets/` — fonts, icons sprite, terminal texture, favicons, manifest
-- `robots.txt`, `sitemap.xml`, `favicon.ico`, `.well-known/security.txt` live
-  at the repository root: crawlers and browsers fetch those paths from the
-  web root, not from `/assets/`. `.nojekyll` keeps GitHub Pages from running
-  Jekyll, which would ignore the `.well-known/` directory
+- `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `favicon.ico`,
+  `.well-known/security.txt` live at the repository root: crawlers and browsers
+  fetch those paths from the web root, not from `/assets/`. `.nojekyll` keeps
+  GitHub Pages from running Jekyll, which would ignore the `.well-known/`
+  directory
