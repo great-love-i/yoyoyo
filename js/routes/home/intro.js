@@ -205,20 +205,29 @@ export function createIntro({ id, scrollIndicatorHidden = undefined }) {
     });
   }
 
-  // Defer the decorative sphere chunk until idle so hero text paints first
+  // Defer the decorative sphere chunk until the page has loaded and the main
+  // thread is idle so hero text and styles paint without worker contention.
   const loadThreeSafe = () => {
     void loadThree();
   };
-  if ("requestIdleCallback" in window) {
-    idleId = window.requestIdleCallback(loadThreeSafe, { timeout: 1500 });
+  const scheduleLoad = () => {
+    if ("requestIdleCallback" in window) {
+      idleId = window.requestIdleCallback(loadThreeSafe, { timeout: 1500 });
+    } else {
+      timeoutId = setTimeout(loadThreeSafe, 600);
+    }
+  };
+  if (document.readyState === "complete") {
+    scheduleLoad();
   } else {
-    timeoutId = setTimeout(loadThreeSafe, 600);
+    window.addEventListener("load", scheduleLoad, { once: true });
   }
 
   return {
     el: sectionEl,
     destroy() {
       destroyed = true;
+      window.removeEventListener("load", scheduleLoad);
       if ("requestIdleCallback" in window) window.cancelIdleCallback(idleId);
       clearTimeout(timeoutId);
       offScrollClick();

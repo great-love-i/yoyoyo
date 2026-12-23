@@ -1,8 +1,7 @@
 // Build dist/js (bundled+minified entries, shared chunks hashed) and
 // dist/css (one minified stylesheet per page) from the plain sources.
-// Three.js stays external: it loads lazy from jsDelivr via the import map
-// in index.html. Committed dist/ is what GitHub Pages serves; CI fails
-// when dist/ is stale relative to sources.
+// Everything ships local; committed dist/ is what GitHub Pages serves and
+// CI fails when dist/ is stale relative to sources.
 import * as esbuild from "esbuild";
 import subsetFont from "subset-font";
 import fs from "node:fs";
@@ -25,15 +24,25 @@ await esbuild.build({
   ],
   bundle: true,
   format: "esm",
-  // Splitting keeps the dynamic Three.js imports (displacement sphere,
-  // MacBook) as lazy chunks and shares common code between entries.
+  // Splitting keeps the lazy dynamic imports (displacement sphere,
+  // MacBook) out of the initial page bundle.
   splitting: true,
   minify: true,
   target: "es2020",
-  external: ["three", "three/addons/*"],
   outdir: jsOut,
   entryNames: "[name]",
   chunkNames: "chunk-[hash]",
+});
+
+// Three.js runs in an OffscreenCanvas worker so parsing and scene setup stay
+// off the main thread. Bundled and tree-shaken from the local package.
+await esbuild.build({
+  entryPoints: [path.join(root, "js/three/worker.js")],
+  bundle: true,
+  format: "esm",
+  minify: true,
+  target: "es2020",
+  outfile: path.join(jsOut, "hero-worker.js"),
 });
 
 // core.css is a concatenation of marker-delimited sections

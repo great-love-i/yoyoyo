@@ -26,8 +26,22 @@ for (const [rel, budget] of budgets) {
   console.log(`${status} ${rel.padEnd(34)} ${String(actual).padStart(7)} / ${budget} bytes`);
 }
 
+// The hero worker is lazy-loaded off the main thread and bundles Three.js
+// (~600 KB tree-shaken); it gets its own budget instead of the page JS total.
+const WORKER_FILE = "hero-worker.js";
+const WORKER_BUDGET = 650_000;
+const workerSize = size(`dist/js/${WORKER_FILE}`);
+const workerOk = workerSize <= WORKER_BUDGET;
+if (!workerOk) failed = true;
+console.log(
+  `${workerOk ? "ok  " : "OVER"} ${`dist/js/${WORKER_FILE}`.padEnd(34)} ${String(workerSize).padStart(7)} / ${WORKER_BUDGET} bytes`,
+);
+
 const jsDir = path.join(root, "dist", "js");
-const jsTotal = fs.readdirSync(jsDir).reduce((sum, f) => sum + fs.statSync(path.join(jsDir, f)).size, 0);
+const jsTotal = fs
+  .readdirSync(jsDir)
+  .filter((f) => f !== WORKER_FILE)
+  .reduce((sum, f) => sum + fs.statSync(path.join(jsDir, f)).size, 0);
 const JS_TOTAL_BUDGET = 70_000;
 console.log(`${jsTotal <= JS_TOTAL_BUDGET ? "ok  " : "OVER"} ${"dist/js total".padEnd(34)} ${String(jsTotal).padStart(7)} / ${JS_TOTAL_BUDGET} bytes`);
 if (jsTotal > JS_TOTAL_BUDGET) failed = true;

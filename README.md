@@ -3,7 +3,7 @@
 Plain HTML, CSS and JavaScript (ES modules) + Three.js. No framework.
 Sources live in `js/` and `css/`; `bun run build` (esbuild) bundles them
 into `dist/` (one entry + shared chunks per page, one minified stylesheet
-per page, Three.js kept external on jsDelivr). Commit `dist/` together
+per page, Three.js in an OffscreenCanvas worker). Commit `dist/` together
 with source changes — CI fails when `dist/` is stale. GitHub Pages serves
 the repository root, including `dist/`.
 
@@ -21,8 +21,8 @@ Pages: `/` (home), `/contact/` (contact), `/404.html` (not found).
 
 `bun run check` enforces per-file size budgets on `dist/` (see
 `scripts/check-budgets.mjs`) and runs in CI on every push.
-Three.js 0.187.0 loads from the jsDelivr CDN through the import map in
-`index.html` (home only); everything else is local.
+Three.js 0.187.0 is bundled locally into `dist/js/hero-worker.js` and runs
+off the main thread; everything else is local too.
 
 ## Layout
 
@@ -34,8 +34,9 @@ Three.js 0.187.0 loads from the jsDelivr CDN through the import map in
   shell, observable stores, hash-scroll helper
 - `js/components/`, `js/layouts/`, `js/routes/` — DOM factories returning
   `{ el, destroy }`
-- `js/three/` — displacement sphere (custom Phong shaders) and procedural
-  MacBook, plus scene disposal helpers
+- `js/three/` — worker client and entry (`worker-client.js`, `worker.js`),
+  displacement sphere (custom Phong shaders) and procedural MacBook scenes
+  on an OffscreenCanvas worker, plus scene disposal helpers
 - `assets/` — fonts, icons sprite, terminal texture, favicons, manifest
 - `robots.txt`, `sitemap.xml`, `favicon.ico`, `.well-known/security.txt` live
   at the repository root: crawlers and browsers fetch those paths from the
