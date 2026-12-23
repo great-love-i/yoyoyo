@@ -1,7 +1,7 @@
 # Sumit Sharma — portfolio
 
 Plain HTML, CSS and JavaScript (ES modules) + Three.js. No framework.
-Sources live in `js/` and `css/`; `npm run build` (esbuild) bundles them
+Sources live in `js/` and `css/`; `bun run build` (esbuild) bundles them
 into `dist/` (one entry + shared chunks per page, one minified stylesheet
 per page, Three.js kept external on jsDelivr). Commit `dist/` together
 with source changes — CI fails when `dist/` is stale. GitHub Pages serves
@@ -10,8 +10,8 @@ the repository root, including `dist/`.
 ## Run
 
 ```bash
-npm install
-npm run build
+bun install
+bun run build
 python3 -m http.server 7778
 ```
 
@@ -19,7 +19,7 @@ Pages: `/` (home), `/contact/` (contact), `/404.html` (not found).
 
 ## Performance budgets
 
-`npm run check` enforces per-file size budgets on `dist/` (see
+`bun run check` enforces per-file size budgets on `dist/` (see
 `scripts/check-budgets.mjs`) and runs in CI on every push.
 Three.js 0.187.0 loads from the jsDelivr CDN through the import map in
 `index.html` (home only); everything else is local.
