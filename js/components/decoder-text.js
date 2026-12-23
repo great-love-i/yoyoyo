@@ -62,14 +62,20 @@ export function createDecoderText({
     contentEl,
   );
 
+  let charEls = [];
+
   function renderOutput() {
-    contentEl.replaceChildren(
-      ...output.map((item) => {
-        const span = h("span", { class: styles[item.type] });
-        span.textContent = item.value;
-        return span;
-      }),
-    );
+    if (!charEls.length) {
+      charEls = output.map(() => h("span", { class: styles.value }));
+      contentEl.replaceChildren(...charEls);
+    }
+    for (let index = 0; index < output.length; index++) {
+      const item = output[index];
+      const span = charEls[index];
+      if (span.textContent !== item.value) span.textContent = item.value;
+      const nextClass = styles[item.type];
+      if (span.className !== nextClass) span.className = nextClass;
+    }
   }
 
   // Port of the React effect body; re-runs when start/reduced-motion changes.
